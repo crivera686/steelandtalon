@@ -589,7 +589,7 @@ export default function Page() {
             <div className="space-y-4 text-sm text-zinc-300">
               <div className="bg-zinc-900/80 border border-zinc-800 rounded-2xl p-6">
                 <h3 className="font-semibold mb-2 text-zinc-100">
-                  Adress:
+                  Address:
                   31570 Railroad Canyon Rd. Suite 219
                   Canyon Lake, CA. 92570
                 </h3>
