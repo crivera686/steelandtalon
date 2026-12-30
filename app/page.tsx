@@ -250,7 +250,7 @@ export default function Page() {
                 replace.
               </p>
               <a
-                href="https://calendly.com/YOUR-BOOKING-LINK"
+                href="https://calendly.com/steelandtalon-info"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center justify-center px-5 py-2.5 rounded-lg bg-zinc-100 text-black text-sm font-semibold hover:bg-white"
