@@ -448,7 +448,10 @@ export default function Page() {
                 professional training group focused on turning fundamentals
                 into performance. Our curriculum scales from first shots to
                 defensive standards and CCW quals. No ego, no shortcuts — just
-                safe, efficient reps with measurable progress.
+                safe, efficient reps with measurable progress. Training classes
+                are lead by instructor Chris Rivera handling in class safety 
+                before any range time or in home tactics are implimented, 
+                safety is always at the front of our training.
               </p>
               <p className="mb-3">
                 Our apparel line reflects the same mindset: durable, honest
@@ -466,7 +469,8 @@ export default function Page() {
               <h3 className="font-semibold mb-2 text-zinc-100">
                 Region &amp; Contact
               </h3>
-              <p>Inland Empire, CA (training locations vary)</p>
+              <p>31570 Railroad Canyon Rd. Suite 219
+                Canyon Lake, CA 92570 (training locations vary)</p>
               <p className="mt-2">
                 Phone:{" "}
                 <a href="tel:19515341987" className="text-zinc-100">
@@ -585,7 +589,7 @@ export default function Page() {
             <div className="space-y-4 text-sm text-zinc-300">
               <div className="bg-zinc-900/80 border border-zinc-800 rounded-2xl p-6">
                 <h3 className="font-semibold mb-2 text-zinc-100">
-                  Direct Contact
+                  Adress:
                   31570 Railroad Canyon Rd. Suite 219
                   Canyon Lake, CA. 92570
                 </h3>
