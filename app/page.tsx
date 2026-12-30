@@ -79,7 +79,8 @@ export default function Page() {
                 Range-Ready Apparel
               </h1>
               <p className="mt-4 text-zinc-300 max-w-prose text-sm md:text-base">
-                Steel &amp; Talon delivers professional firearms instruction and
+                Steel &amp; Talon delivers professional firearms instruction with
+                lead instuctor Chris Rivera along with a supporting team and
                 hard-use apparel built for the range, the street, and the shop.
                 No ego. No shortcuts. Just safe reps and gear that earns its
                 keep.
@@ -585,6 +586,8 @@ export default function Page() {
               <div className="bg-zinc-900/80 border border-zinc-800 rounded-2xl p-6">
                 <h3 className="font-semibold mb-2 text-zinc-100">
                   Direct Contact
+                  31570 Railroad Canyon Rd. Suite 219
+                  Canyon Lake, CA. 92570
                 </h3>
                 <p>
                   Phone:{" "}
